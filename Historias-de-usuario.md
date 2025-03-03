@@ -3,3 +3,4 @@
 3. Creación de un perfil con habilidades: Como usuario, quiero agregar mis habilidades y conocimientos en mi perfil para que otros puedan encontrarme fácilmente.
 4. Mensajería entre usuarios: Como usuario, quiero poder enviar mensajes a otros usuarios para coordinar sesiones de aprendizaje. 
 5. Sistema de calificación y reseñas: Como usuario, quiero poder calificar y dejar reseñas a las personas con las que he interactuado para ayudar a otros a elegir mejor. 
+6. Participación en foros: Como usuario, quiero poder responder las publicaciones de las demás personas para ganar puntos y subir de rango.
