@@ -1,14 +1,9 @@
-| Identificador           | HU01                          | 
+| Identificador           | HU1                          | 
 |-------------------------|--------------------------------| 
 | Nombre| Registro de usuario| 
 | Resumen| Como usuario, quiero registrarme con mi correo y contraseña para acceder a la plataforma.| 
 |Puntos HU||
-| Criterios de aceptación |* La contraseña debe tener al menos 8 caracteres. |
-||* Se debe validar que el correo ingresado tenga un formato válido (@gmail...) |
-||* .... |
-||* .... |
-||* Se debe mostrar un error en caso de que no sea posible realizar el registro. |
-||* Se debe enviar email de confirmación al realizar el registro. |
+| Criterios de aceptación |* La contraseña debe tener al menos 8 caracteres. <br> * Se debe validar que el correo ingresado tenga un formato válido (@gmail...) <br> * Se debe mostrar un error en caso de que no sea posible realizar el registro. <br> * Se debe enviar email de confirmación al realizar el registro. |
 | Mockups                 |  | 
 
 
