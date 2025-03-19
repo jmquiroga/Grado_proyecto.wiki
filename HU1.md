@@ -5,7 +5,7 @@
 |Puntos HU||
 | Criterios de aceptación |* La contraseña debe tener al menos 8 caracteres. <br> * Se debe validar que el correo ingresado tenga un formato válido (@gmail...) <br> * Se debe mostrar un error en caso de que no sea posible realizar el registro. <br> * Se debe enviar email de confirmación al realizar el registro. |
 | Mockups                 |  | 
-|Responsable||
+|Responsable|camilo Andres Sanchez|
 
 
 ### Revisión
