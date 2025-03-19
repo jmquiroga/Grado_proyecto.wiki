@@ -5,7 +5,7 @@
 |Puntos HU||
 | Criterios de aceptación |✅ Validar que el formato del correo ingresado sea válido. <br> ✅ Mostrar un error si las credenciales son incorrectas.|
 | Mockups                 |  | 
-|Responsable||
+|Responsable|Juan Manuel Quiroga|
 
 
 ### Revisión
