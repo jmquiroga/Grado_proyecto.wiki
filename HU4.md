@@ -1,4 +1,4 @@
-| Identificador           | HU5                          | 
+| Identificador           | HU4                          | 
 |-------------------------|--------------------------------| 
 | Nombre| Iniciar sesión| 
 | Resumen| Como usuario registrado, quiero ingresar con mis credenciales para acceder a mi cuenta.| 
