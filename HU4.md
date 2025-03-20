@@ -1,20 +1,15 @@
-| Identificador           | HU4                          | 
-|-------------------------|--------------------------------| 
-| Nombre| Iniciar sesión| 
-| Resumen| Como usuario registrado, quiero ingresar con mis credenciales para acceder a mi cuenta.| 
-|Puntos HU||
-| Criterios de aceptación |✅ Validar que el formato del correo ingresado sea válido. <br> ✅ Mostrar un error si las credenciales son incorrectas.|
-| Mockups                 |  | 
-|Responsable|Camilo Andres Sanchez|
+| Identificador           | HU4                          |  
+|-------------------------|--------------------------------|  
+| Nombre                 | Enviar solicitudes de conexión |  
+| Resumen                | Como usuario, quiero enviar solicitudes a otros usuarios para interactuar en la plataforma. |  
+| Puntos HU              |  |  
+| Criterios de aceptación | * Opción para aceptar o rechazar solicitudes. <br> * Notificar al usuario cuando reciba una solicitud. |  
+| Mockups                |  |  
+| Responsable            | Camilo Andrés Sánchez |  
 
-
-### Revisión
-Criterios | Descripción | Observaciones para la inspección
--- | -- | --
-Completo | Cubre totalmente las funcionalidades solicitadas en el enunciado y contiene lo necesario para cumplir con su objetivo. | |
-Consistente | En la HU no se presentan contradicciones o inconsistencias. | |
-Negociable | Se ha determinado para la historia si es necesaria o deseable. | |
-Valiosa | La historia genera valor al producto y a sus posibles usuarios. ||
-Estimable | Se puede estimar el esfuerzo para desarrollar la historia en una tecnología definida y conocida. | |
-Pequeña | La historia no requiere más de 2 días para ser desarrollada por una persona. ||
-Comprobable (se puede verificar / probar) | La descripción de la historia y de los criterios de aceptación son suficientes para comprobar la correcta ejecución de la historia. ||
+### Revisión  
+| Criterios  | Descripción  | Observaciones para la inspección |  
+|------------|-------------|--------------------------------|  
+| Completo   | Cubre totalmente las funcionalidades solicitadas en el enunciado y contiene lo necesario para cumplir con su objetivo. |  |  
+| Consistente | En la HU no se presentan contradicciones o inconsistencias. |  |  
+| Negociable  | Se ha determinado para la historia si es necesaria o deseable. |  |
